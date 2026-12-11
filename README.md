@@ -26,9 +26,6 @@ because I needed it and it kept being useful.
 | | |
 |---|---|
 | [onframer-js](https://github.com/soft2help/onframer-js) | JS SDK to embed and drive OnFramer from a web app |
-| [start-stop-ec2-rds-machines](https://github.com/soft2help/start-stop-ec2-rds-machines) | Schedule EC2/RDS start and stop. The boring script that quietly cuts an AWS bill |
-| [update-securitygroups-route53-domain](https://github.com/soft2help/update-securitygroups-route53-domain) | Keep Route53 records and security groups in step with a changing public IP |
-| [powershell-profile](https://github.com/soft2help/powershell-profile) | Modular PowerShell profile. Setting up a new machine should take minutes |
 | [capture](https://github.com/soft2help/capture) | Image capture and perspective correction from IP cameras |
 
 ### Writing
