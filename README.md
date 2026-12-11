@@ -25,6 +25,7 @@ because I needed it and it kept being useful.
 
 | | |
 |---|---|
+| [s2h-bw-secrets](https://github.com/soft2help/s2h-bw-secrets) | `.env` files in Bitwarden, checked against what production is running |
 | [onframer-js](https://github.com/soft2help/onframer-js) | JS SDK to embed and drive OnFramer from a web app |
 | [capture](https://github.com/soft2help/capture) | Image capture and perspective correction from IP cameras |
 
